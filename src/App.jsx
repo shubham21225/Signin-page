@@ -20,7 +20,7 @@ const App = () => {
         <button onClick={() => setCurrentPage(4)} className="px-4 py-2 bg-red-500 text-white rounded">Page 4</button>
       </div>
 
-      {/* Render Pages Dynamically */}
+     
       <div>
         {currentPage === 1 && <Page1 setCurrentPage={setCurrentPage}  />}
         {currentPage === 2 && <Page2 setCurrentPage={setCurrentPage} />}
@@ -31,4 +31,4 @@ const App = () => {
   );
 };
 
-export defaclt App;
+export default App;
